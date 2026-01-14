@@ -8,6 +8,7 @@ public class ThreadTestApplication {
 
     public static void main(String[] args) {
         SpringApplication.run(ThreadTestApplication.class, args);
+        System.out.println("Hello World!");
     }
 
 }
